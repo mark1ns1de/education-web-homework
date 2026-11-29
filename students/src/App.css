@@ -1,0 +1,70 @@
+.layout {
+  max-width: 66rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 6vw, 4rem);
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-card, .counter {
+  padding: 1.25rem;
+  border: 1px solid #cfdee1;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.student-card { height: 100%; }
+
+.course-badge {
+  display: inline-block;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.4rem;
+  background: #d8eeeb;
+  color: #175452;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+h2 { margin: 0.75rem 0 0.4rem; font-size: 1.125rem; }
+p { margin: 0; color: #45616a; }
+.counter h2 { margin-top: 0; }
+
+.counter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+
+button {
+  min-height: 2.75rem;
+  padding: 0.6rem 0.875rem;
+  border: 1px solid #12686e;
+  border-radius: 0.55rem;
+  background: #12686e;
+  color: #fff;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:hover { background: #0e5257; }
+button.secondary { background: #fff; color: #12565b; }
+button.secondary:hover { background: #e5f2f2; }
