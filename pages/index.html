@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Домашня робота з JavaScript і React</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        background: #edf0fa;
+        color: #1b2340;
+      }
+
+      body { margin: 0; }
+
+      main {
+        width: min(100% - 2rem, 43rem);
+        margin: 0 auto;
+        padding: clamp(2rem, 7vw, 5rem) 0;
+      }
+
+      h1 {
+        max-width: 18ch;
+        margin: 0 0 1.75rem;
+        font-size: clamp(2rem, 7vw, 3.75rem);
+        line-height: 1.05;
+        letter-spacing: -0.045em;
+      }
+
+      ul { display: grid; gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+
+      a {
+        display: block;
+        padding: 1.05rem 1.25rem;
+        border: 1px solid #c7cfe8;
+        border-radius: 0.75rem;
+        background: #fff;
+        color: #2a3981;
+        font-size: 1.125rem;
+        font-weight: 700;
+      }
+
+      a:hover { background: #f7f8ff; }
+      a:focus-visible { outline: 3px solid #3547a2; outline-offset: 3px; }
+
+      small {
+        display: block;
+        margin-bottom: 0.25rem;
+        color: #495372;
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Домашня робота з JavaScript і React</h1>
+      <nav aria-label="Завдання">
+        <ul>
+          <li><a href="./facts/"><small>Завдання 1</small>Цікавий факт дня</a></li>
+          <li><a href="./students/"><small>Завдання 2 і 3</small>Каталог студентів</a></li>
+          <li><a href="./movie-watchlist/"><small>Завдання 4</small>Movie Watchlist</a></li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

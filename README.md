@@ -1,5 +1,14 @@
 # Домашня робота з JavaScript і React
 
+## Онлайн-демо
+
+[Усі завдання на GitHub Pages](https://mark1ns1de.github.io/education-web-homework/)
+
+- [Цікавий факт дня](https://mark1ns1de.github.io/education-web-homework/facts/)
+- [Інтерактивний каталог студентів](https://mark1ns1de.github.io/education-web-homework/students/)
+- [Movie Watchlist](https://mark1ns1de.github.io/education-web-homework/movie-watchlist/)
+
+
 ## Завдання 1. Генератор випадкових фактів
 
 Відкрийте `facts/index.html` у браузері та натисніть «Отримати факт». Для запиту до [Useless Facts API](https://uselessfacts.jsph.pl/api/v2/facts/random?language=en) потрібен інтернет.

@@ -1,0 +1,58 @@
+name: Publish GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: |
+            students/package-lock.json
+            movie-watchlist/package-lock.json
+      - name: Build React projects
+        run: |
+          npm --prefix students ci
+          npm --prefix students run build -- --base=./
+          npm --prefix movie-watchlist ci
+          npm --prefix movie-watchlist run build -- --base=./
+      - name: Assemble Pages site
+        run: |
+          mkdir -p _site/facts _site/students _site/movie-watchlist
+          cp pages/index.html _site/
+          cp facts/{index.html,script.js,styles.css} _site/facts/
+          cp -R students/dist/. _site/students/
+          cp -R movie-watchlist/dist/. _site/movie-watchlist/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
