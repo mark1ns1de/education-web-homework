@@ -1,0 +1,57 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #201b35;
+  background: #f1edfc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 1.25rem;
+  display: grid;
+  place-items: center;
+}
+
+.fact-card {
+  width: min(100%, 40rem);
+  padding: clamp(1.5rem, 6vw, 3.5rem);
+  background: #fff;
+  border-top: 5px solid #623bbb;
+  border-radius: 1.25rem;
+  box-shadow: 0 16px 48px #2c1a5b1a;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+#fact {
+  min-height: 4.5rem;
+  margin: 1.5rem 0;
+  color: #544b68;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+#fact.error { color: #9c2346; }
+
+button {
+  min-height: 2.75rem;
+  padding: 0.65rem 1.15rem;
+  border: 0;
+  border-radius: 0.6rem;
+  color: #fff;
+  background: #623bbb;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:not(:disabled):hover { background: #4e2b9e; }
+button:disabled { opacity: 0.65; cursor: wait; }
+button:focus-visible { outline: 3px solid #623bbb; outline-offset: 4px; }
